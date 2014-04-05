@@ -37,6 +37,8 @@ Context properties:
                     data from the server (see _data_ prop.) Defaults to an
                     empty object `{}`
 
+The DataFetch mixin introduces a jQuery dependency. Its built-in JSONP support is worth the money, but this doesn't mean Cosmos can't run without jQuery, as [_Components can implement any data mechanism._](https://github.com/skidding/cosmos#manifesto)
+
 ## PersistState
 
 Heart of the Cosmos framework. Enables dumping a state object into a Component

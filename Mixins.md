@@ -7,7 +7,7 @@ of a Component. While mixins can optionally profit from other mixins when
 combined, they are independent by nature and should follow the Single 
 Responsibility Principle.
 
-Core mixins are be placed under the `Cosmos.mixins` namespace.
+Core mixins are placed under the `Cosmos.mixins` namespace.
 
 ## DataFetch
 

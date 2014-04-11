@@ -37,6 +37,14 @@ Context properties:
                     data from the server (see _data_ prop.) Defaults to an
                     empty object `{}`
 
+Context methods:
+
+- **getDataUrl**: The data URL can be generated dynamically by composing it
+                  using other props, inside a custom method that receives
+                  the next props as arguments and returns the data URL. The
+                  expected method name is "getDataUrl" and overrides the
+                  dataUrl prop when implemented.
+
 The DataFetch mixin introduces a jQuery dependency. Its built-in JSONP support is worth the money, but this doesn't mean Cosmos can't run without jQuery, as [_Components can implement any data mechanism._](https://github.com/skidding/cosmos#manifesto)
 
 ## PersistState

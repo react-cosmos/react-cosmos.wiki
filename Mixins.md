@@ -91,7 +91,7 @@ React.createComponent({
 
 Methods:
 
-  - **getUrlFromProps** - Serializes a props object into a browser-complient
+  - **getUrlFromProps** - Serializes a props object into a browser-compliant
                           URL. The URL generated can be simply put inside the
                           _href_ attribute of an `<a>` tag, and can be combined
                           with the generateSnapshot method of the PersistState

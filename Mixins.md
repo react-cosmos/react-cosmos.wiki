@@ -31,12 +31,6 @@ Props:
 - **pollInterval** - An interval in milliseconds for polling the data URL.
                      Defaults to 0, which means no polling.
 
-Context properties:
-
-- **initialData** - The initial value of `state.data`, before receiving and
-                    data from the server (see _data_ prop.) Defaults to an
-                    empty object `{}`
-
 Context methods:
 
 - **getDataUrl**: The data URL can be generated dynamically by composing it
@@ -49,8 +43,9 @@ The DataFetch mixin introduces a jQuery dependency. Its built-in JSONP support i
 
 ## PersistState
 
-Heart of the Cosmos framework. Enables dumping a state object into a Component
-and exporting the current state.
+Heart of the Cosmos framework. Links components with their children
+recursively. This makes it possible to inject nested state intro a tree of
+compoents, as well as serializing them into a single snapshot.
 
 ```js
 {
@@ -62,14 +57,17 @@ and exporting the current state.
 Props:
 
 - **state** - An object that will be poured inside the initial Component
-              _state_ as soon as it loads (replacing any default state.)
+              _state_ as soon as it loads
 
 Methods:
 
-- **generateSnapshot** - Generate a snapshot of the Component _props_
-                         (including current _state_.) It excludes internal
-                         props set by React during run-time and props with
-                         [default values.](http://facebook.github.io/react/docs/component-specs.html#getdefaultprops)
+- **serialize** - Generate a snapshot with the the _props_ and _state_ of a 
+                  component combined, including the state of all nested child 
+                  components
+- **loadChild** - Render a child component based on the props the corresponding
+                  _.children_ function generates. The first argument is the
+                  component ref and the rest are passed on to the _.children_ 
+                  function
 
 ## Url
 

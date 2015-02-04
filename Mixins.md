@@ -37,6 +37,8 @@ Methods:
                   component ref and the rest are passed on to the _.children_ 
                   function
 
+## DataFetch
+
 Bare functionality for fetching server-side JSON data inside a Component. Uses
 basic Ajax requests and setInterval for polling.
 

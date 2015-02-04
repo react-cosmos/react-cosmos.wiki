@@ -9,7 +9,34 @@ Responsibility Principle.
 
 Core mixins are placed under the `Cosmos.mixins` namespace.
 
-## DataFetch
+## PersistState
+
+Heart of the Cosmos framework. Links components with their children
+recursively. This makes it possible to inject nested state intro a tree of
+compoents, as well as serializing them into a single snapshot.
+
+```js
+{
+  "component": "Item",
+  "state": {"name": "John Doe", "age": "24"}
+}
+```
+
+Props:
+
+- **state** - An object that will be poured inside the initial Component
+              _state_ as soon as it loads
+
+Methods:
+
+- **serialize** - Generate a snapshot with the the _props_ and _state_ of a 
+                  component combined, including the state of all nested child 
+                  components
+- **loadChild** - Render a child component based on the props the corresponding
+                  _.children_ function generates. The first argument is the
+                  component ref and the rest are passed on to the _.children_ 
+                  function
+## ComponentTree
 
 Bare functionality for fetching server-side JSON data inside a Component. Uses
 basic Ajax requests and setInterval for polling.
@@ -40,34 +67,6 @@ Context methods:
                   dataUrl prop when implemented.
 
 The DataFetch mixin introduces a jQuery dependency. Its built-in JSONP support is worth the money, but this doesn't mean Cosmos can't run without jQuery, as [_Components can implement any data mechanism._](https://github.com/skidding/cosmos#manifesto)
-
-## PersistState
-
-Heart of the Cosmos framework. Links components with their children
-recursively. This makes it possible to inject nested state intro a tree of
-compoents, as well as serializing them into a single snapshot.
-
-```js
-{
-  "component": "Item",
-  "state": {"name": "John Doe", "age": "24"}
-}
-```
-
-Props:
-
-- **state** - An object that will be poured inside the initial Component
-              _state_ as soon as it loads
-
-Methods:
-
-- **serialize** - Generate a snapshot with the the _props_ and _state_ of a 
-                  component combined, including the state of all nested child 
-                  components
-- **loadChild** - Render a child component based on the props the corresponding
-                  _.children_ function generates. The first argument is the
-                  component ref and the rest are passed on to the _.children_ 
-                  function
 
 ## Url
 

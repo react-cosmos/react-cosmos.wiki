@@ -9,11 +9,11 @@ Responsibility Principle.
 
 Core mixins are placed under the `Cosmos.mixins` namespace.
 
-## PersistState
+## ComponentTree
 
 Heart of the Cosmos framework. Links components with their children
 recursively. This makes it possible to inject nested state intro a tree of
-compoents, as well as serializing them into a single snapshot.
+components, as well as serializing them into a single snapshot.
 
 ```js
 {
@@ -36,7 +36,6 @@ Methods:
                   _.children_ function generates. The first argument is the
                   component ref and the rest are passed on to the _.children_ 
                   function
-## ComponentTree
 
 Bare functionality for fetching server-side JSON data inside a Component. Uses
 basic Ajax requests and setInterval for polling.

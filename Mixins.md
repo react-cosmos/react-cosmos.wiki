@@ -44,7 +44,7 @@ built-in Router.
 
 ```js
 React.createComponent({
-  mixins: [Cosmos.mixins.PersistState,
+  mixins: [Cosmos.mixins.ComponentTree,
            Cosmos.mixins.Url],
   render: function() {
     return React.DOM.a({
@@ -60,7 +60,7 @@ Methods:
   - **getUrlFromProps** - Serializes a props object into a browser-compliant
                           URL. The URL generated can be simply put inside the
                           _href_ attribute of an `<a>` tag, and can be combined
-                          with the generateSnapshot method of the PersistState
+                          with the generateSnapshot method of the ComponentTree
                           mixin to create a link that opens the current
                           Component at root level (full window.)
   - **routeLink** - Any `<a>` tag can have this method bound to its onClick

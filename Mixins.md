@@ -37,18 +37,17 @@ Methods:
                   component ref and the rest are passed on to the _.children_ 
                   function
 
-## Url
+## Router
 
-Enables basic linking between Components, with optional use of the minimal
-built-in Router.
+Enables linking between Components, with the use of the built-in Cosmos Router.
 
 ```js
 React.createComponent({
   mixins: [Cosmos.mixins.ComponentTree,
-           Cosmos.mixins.Url],
+           Cosmos.mixins.Router],
   render: function() {
     return React.DOM.a({
-      href: this.getUrlFromProps(this.generateSnapshot()),
+      href: this.getUrlFromProps(this.serialize()),
       onClick: this.routeLink
     }, "Maximize");
   }

@@ -59,11 +59,10 @@ Methods:
   - **getUrlFromProps** - Serializes a props object into a browser-compliant
                           URL. The URL generated can be simply put inside the
                           _href_ attribute of an `<a>` tag, and can be combined
-                          with the generateSnapshot method of the ComponentTree
-                          mixin to create a link that opens the current
-                          Component at root level (full window.)
+                          with the serialize method of the ComponentTree mixin 
+                          to create a link that opens the current Component 
+                          at root level (full window.)
   - **routeLink** - Any `<a>` tag can have this method bound to its onClick
-                    event to have their corresponding _href_ location picked up
-                    by the built-in Router implementation, which uses
-                    _pushState_ to switch between Components instead of
-                    reloading pages.
+                    event to have its corresponding _href_ location picked up
+                    by the Cosmos Router, which uses _pushState_ to switch 
+                    between Components instead of reloading pages.

@@ -1,1 +1,1 @@
-Welcome to the cosmos wiki!
+Read the Cosmos [_manifesto_](https://github.com/skidding/cosmos/wiki/Manifesto) or about the [motivation](https://github.com/skidding/cosmos/wiki/Problem) behind the project.
